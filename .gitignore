@@ -1,0 +1,17 @@
+# Ignore Terraform artifacts
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+*.tfvars
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment files
+.env
+
+# Ignore editor settings
+.vscode/
+.idea/
